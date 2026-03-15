@@ -1,0 +1,11 @@
+﻿// AppDelegate.cs
+
+using Foundation;
+
+namespace SQuan.Helpers.Maui.SafetyNet.Sample;
+
+[Register("AppDelegate")]
+public class AppDelegate : MauiUIApplicationDelegate
+{
+	protected override MauiApp CreateMauiApp() => MauiProgram.CreateMauiApp();
+}

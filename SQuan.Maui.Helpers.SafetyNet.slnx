@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="sample/SQuan.Helpers.Maui.SafetyNet.Sample/SQuan.Helpers.Maui.SafetyNet.Sample.csproj" />
+  <Project Path="src/SQuan.Helpers.Maui.SafetyNet.SourceGenerators/SQuan.Helpers.Maui.SafetyNet.SourceGenerators.csproj" Id="4e22dac6-bd9d-46bf-ad83-b65c101e8062" />
+  <Project Path="src/SQuan.Helpers.Maui.SafetyNet/SQuan.Helpers.Maui.SafetyNet.csproj" Id="52de30bc-f1e7-41cc-a8f0-620678041a5a" />
+</Solution>
