@@ -19,7 +19,7 @@ public partial class MainPage : ContentPage, IRecipient<SafetyNetExceptionMessag
 
 	[SafetyNet]
 	void OnCaughtException_Safe(object sender, EventArgs e)
-		=> throw new Exception("Uncaught Exception");
+		=> throw new Exception("Caught Exception");
 
 	async void OnUncaughtBadRoute(object sender, EventArgs e)
 		=> await Shell.Current.GoToAsync("Uncaught Bad Route");
@@ -40,8 +40,8 @@ public partial class MainPage : ContentPage, IRecipient<SafetyNetExceptionMessag
 		GC.Collect();
 	}
 
-	void OnCrash4(object sender, EventArgs e)
-		=> SafetyNet.QueueException(new Exception("Crash 4"));
+	void OnSimulatedCrash(object sender, EventArgs e)
+		=> SafetyNet.QueueException(new Exception("Simulated Crash"));
 
 	protected override void OnNavigatedTo(NavigatedToEventArgs args)
 	{

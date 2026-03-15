@@ -38,7 +38,7 @@
         <VerticalStackLayout Padding="30,30,30,250" Spacing="25">
             <VerticalStackLayout>
                 <Label Style="{StaticResource FormLabel}" Text="Generic Exception" />
-                <Label Style="{StaticResource FormHint}" Text="Intercepted on Windows, crashes immediately on Android" />
+                <Label Style="{StaticResource FormHint}" Text="First button exception is intercepted on Windows only. Second button is intercepted on all platforms." />
             </VerticalStackLayout>
             <HorizontalStackLayout Spacing="15">
                 <Button Clicked="OnUncaughtException" Text="Uncaught Exception" />
@@ -49,7 +49,7 @@
 
             <VerticalStackLayout>
                 <Label Style="{StaticResource FormLabel}" Text="Bad Route Exception" />
-                <Label Style="{StaticResource FormHint}" Text="Intercepted on Windows, crashes immediately on Android" />
+                <Label Style="{StaticResource FormHint}" Text="First button exception is intercepted on Windows only. Second button is intercepted on all platforms." />
             </VerticalStackLayout>
             <HorizontalStackLayout Spacing="15">
                 <Button Clicked="OnUncaughtBadRoute" Text="Uncaught Bad Route" />
@@ -60,7 +60,7 @@
 
             <VerticalStackLayout>
                 <Label Style="{StaticResource FormLabel}" Text="Unobserved Task Exception" />
-                <Label Style="{StaticResource FormHint}" Text="Intercepted on all platforms, should not crash" />
+                <Label Style="{StaticResource FormHint}" Text="First button creates an unobserved task exception, but, it is only realized when GC collects the exception, which is when the second button should trigger the SafetyNet handler." />
             </VerticalStackLayout>
             <HorizontalStackLayout Spacing="15">
                 <Button Clicked="OnUnobservedTaskException" Text="Unobserved Task Exception" />
@@ -70,10 +70,10 @@
             <BoxView />
 
             <VerticalStackLayout>
-                <Label Style="{StaticResource FormLabel}" Text="Crash 4" />
-                <Label Style="{StaticResource FormHint}" Text="Simulated handled crash, should not crash" />
+                <Label Style="{StaticResource FormLabel}" Text="Simulated Crash" />
+                <Label Style="{StaticResource FormHint}" Text="This button sends a simulated exception directly to the SafetyNet handler." />
             </VerticalStackLayout>
-            <Button Clicked="OnCrash4" Text="Crash 4" />
+            <Button Clicked="OnSimulatedCrash" Text="Simulated Crash" />
 
             <BoxView />
 
