@@ -1,6 +1,5 @@
 ﻿// SafetyNetGenerator.cs
 
-using System.Diagnostics;
 using System.Text;
 using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp.Syntax;
@@ -77,16 +76,12 @@ public class SafetyNetGenerator : IIncrementalGenerator
 		Compilation compilation,
 		IReadOnlyList<MethodDeclarationSyntax> methods)
 	{
-		var now = DateTimeOffset.Now;
-		var cutoff = new DateTimeOffset(now.Year, now.Month, now.Day, 16, 17, 0, now.Offset);
-
-		if (now < cutoff)
+#if SAFETYNET_DEBUG
+		if (!Debugger.IsAttached)
 		{
-			if (!Debugger.IsAttached)
-			{
-				Debugger.Launch();
-			}
+			Debugger.Launch();
 		}
+#endif
 
 		var grouped = methods
 			.Select(m =>

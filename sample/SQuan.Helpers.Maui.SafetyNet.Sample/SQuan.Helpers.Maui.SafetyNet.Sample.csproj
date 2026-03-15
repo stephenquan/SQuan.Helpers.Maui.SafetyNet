@@ -22,7 +22,7 @@
 		<ApplicationTitle>SQuan.Helpers.Maui.SafetyNet.Sample</ApplicationTitle>
 
 		<!-- App Identifier -->
-		<ApplicationId>com.companyname.mauixxxunhandledexceptiondemo</ApplicationId>
+		<ApplicationId>com.companyname.mauisafetynetndemo</ApplicationId>
 
 		<!-- Versions -->
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
